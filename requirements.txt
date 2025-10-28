@@ -1,0 +1,8 @@
+streamlit
+requests
+pandas
+pymongo
+plotly
+folium
+streamlit-folium
+geopy
