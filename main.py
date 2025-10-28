@@ -260,18 +260,12 @@ st.markdown(f"""
 # -------------------------------
 # 📥 डाउनलोड विकल्प
 # -------------------------------
-st.markdown("<h3 style='color:#2E7D32'>📥 डाउनलोड रिपोर्ट</h3>", unsafe_allow_html=True)
-excel_buffer = BytesIO()
-df_district.to_excel(excel_buffer, index=False)
-st.download_button("⬇️ एक्सेल डाउनलोड करें", excel_buffer.getvalue(),
-                   file_name=f"{selected_district}_MGNREGA.xlsx",
-                   mime="application/vnd.ms-excel")
-
 csv_buffer = BytesIO()
-df_district.to_csv(csv_buffer, index=False)
-st.download_button("📄 CSV डाउनलोड करें", csv_buffer.getvalue(),
+df_district.to_csv(csv_buffer, index=False, encoding="utf-8")
+st.download_button("⬇️ CSV डाउनलोड करें", csv_buffer.getvalue(),
                    file_name=f"{selected_district}_MGNREGA.csv",
                    mime="text/csv")
+
 
 # -------------------------------
 # 🗣️ सरल रिपोर्ट
