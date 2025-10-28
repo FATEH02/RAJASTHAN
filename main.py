@@ -289,6 +289,6 @@ st.markdown("""
 <hr>
 <div style='text-align:center; color:#888'>
 🇮🇳 यह पोर्टल जनहित में — ग्रामवासियों को अपने ज़िले के विकास की जानकारी देने के लिए।<br>
-डिज़ाइन और निर्माण: ❤️ Streamlit + Plotly + Folium + data.gov.in
+डिज़ाइन और निर्माण: 
 </div>
 """, unsafe_allow_html=True)
